@@ -1,5 +1,7 @@
 # bible
 
+> **닫음 (2026-12-12)** — 이 사이트(bible.busangames.com)는 닫았다. 성경연구는 이제 모두 ODB 5교구 양무리 사이트(https://odb.asyousaid.me/study/)에 올린다. 여기 있던 글은 그쪽으로 옮겨져 있고, 이 저장소는 보관(읽기 전용)으로 남긴다.
+
 성경 연구 저장소. https://bible.busangames.com
 
 - 글은 `docs/` 아래 마크다운. 폴더가 곧 차례다 (구약·신약·주제·원어).
